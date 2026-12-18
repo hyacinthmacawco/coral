@@ -57,7 +57,7 @@
             title: ({
               "generative-ai.html": "Generative AI",
               "object-oriented-poetry.html": "Object-Oriented Poetry",
-              "non-living-body.html": "Non-Living Body"
+              "non-living-body.html": "Non-living Body"
             })[file.name] || file.name.slice(0, -5).replace(/-/g, " ").replace(/\b\w/g, letter => letter.toUpperCase())
           }))
           .sort((a, b) => a.title.localeCompare(b.title));
