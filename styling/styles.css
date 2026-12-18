@@ -128,3 +128,28 @@ blockquote {
 .search-dock input {
   width: 100%;
 }
+
+/* Keep long content inside the article column. */
+main, main * {
+  min-width: 0;
+}
+
+pre, code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+pre {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+img, video, iframe, table {
+  max-width: 100%;
+}
+
+body {
+  overflow-wrap: anywhere;
+}
