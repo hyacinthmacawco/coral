@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulation</title>
+  <link rel="stylesheet" href="styling/styles.css">
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Simulation</h1>
+
+    <p>A <a href="https://en.wikipedia.org/wiki/Simulation">simulation</a> is an imitative representation of a process that could or does exist in the real world.</p>
+
+    <p>A process is an entity governed by a clock.</p>
+
+    \[
+    \begin{aligned}
+    P &= (E, \le_t) \\
+    \sim_t &= \{E_{t_1}, E_{t_2}, \dots\}
+    \end{aligned}
+    \]
+
+    <p>A simulation is a pair of processes whose cardinalities are not equal.</p>
+
+    \[
+    S = (P_1, P_2), \qquad |P_1| \ne |P_2|
+    \]
+
+    <p>For example, a player playing a video game pauses and unpauses it.</p>
+
+    <p>From the perception of the player, time was discontinuous inside the game.</p>
+
+    <p>This is because no events occurred in the game during the time it was paused.</p>
+
+    <p>However, from the perception of a playable character, time was continuous inside the game.</p>
+
+    <p>This is because the playable character was not aware of the pause.</p>
+
+    <p>For example, if they are midway through swinging their arms while walking, when the game unpauses, their awareness of their swinging motion is continuous with their acted swinging.</p>
+
+    <p>Generally, a break in time results in the cardinality of the clock outside the simulated being larger than the cardinality of the clock inside it.</p>
+
+    <p>The simulator is the process with the highest cardinality.</p>
+
+    \[
+    S^* = \sup(P_1, P_2)
+    \]
+
+    <p>The simulated is the process with the lowest cardinality.</p>
+
+    \[
+    S_* = \inf(P_1, P_2)
+    \]
+
+    <p>Hence, a process is a simulator in virtue of its cardinality, as opposed to its fidelity to the simulated process.</p>
+
+    <p>For example, the graphical fidelity of simulations can range from the pixel graphics of Conway’s Game of Life, to the lifelike graphics of Microsoft Flight Simulator.</p>
+
+    <p>The set of unpausable regions is the partitions of the simulator.</p>
+
+    \[
+    P^* = \Pi(S^*)
+    \]
+
+    <p>The set of pausable regions is the partitions of the simulated.</p>
+
+    \[
+    P_* = \Pi(S_*)
+    \]
+
+    <p>The function form of a simulation is a non-injective surjective function from its simulator to its simulated.</p>
+
+    \[
+    S: S^* \twoheadrightarrow S_*
+    \]
+
+    <p>Hence, a pause hides time by making an element in the simulated non-invertible.</p>
+
+    <p><a href="https://substackcdn.com/image/fetch/$s_!jBLo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff54c8b66-530e-408c-803c-8b6c0644c14b_1280x720.png">image</a> (<a href="https://substackcdn.com/image/fetch/$s_!jBLo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff54c8b66-530e-408c-803c-8b6c0644c14b_1280x720.png">image</a>)</p>
+
+    <p>There are two ways to desimulate a pair of processes.</p>
+
+    <p>The first is to decrease the cardinality of the simulator.</p>
+
+    <p>For example, workers in an office negotiating for lowering the frequency of tasks.</p>
+
+    <p>The second is to increase the cardinality of the simulated.</p>
+
+    <p>For example, multiplayer games have a higher cardinality than singleplayer games, since, when they are paused, regions that are not local to the player continue to progress.</p>
+
+    <p>The timekeeping element in a clock is a harmonic oscillator.</p>
+
+    <p>A harmonic oscillator is an object that oscillates at a set frequency \(\omega\).</p>
+
+    \[
+    \begin{aligned}
+    F &= -kx \\
+    ma &= -kx \\
+    m \frac{d^2 x}{dt^2} &= -kx \\
+    m \frac{d^2 x}{dt^2} + kx &= 0
+    \end{aligned}
+    \]
+
+    <p>Oscillation is the periodic variation in time of some measure about a central value.</p>
+
+    \[
+    \begin{aligned}
+    m \frac{d^2 x}{dt^2} + kx &= 0 \\
+    &\implies x(t) = A \sin(\omega t + \phi) \\
+    \omega &= \sqrt{\frac{k}{m}}
+    \end{aligned}
+    \]
+
+    <p>Modular arithmetic is a system of arithmetic that preserves periodicity.</p>
+
+    \[
+    a_1 \sim a_2,\quad b_1 \sim b_2
+    \implies (a_1 \cdot b_1) \sim (a_2 \cdot b_2)
+    \]
+
+    <p>A clock obeys modular arithmetic.</p>
+
+    \[
+    a \sim_t b \iff a = n\omega b,\quad n \in \mathbb{Z}
+    \]
+
+    <p>When modular arithmetic is applied to a set, it partitions the set into congruence classes.</p>
+
+    \[
+    [a] = \{x \in S \mid x \sim_t a\}
+    \]
+
+    <p>The collection of all congruence classes is called a quotient set.</p>
+
+    \[
+    S / \sim_t = \{[a] \mid a \in S\}
+    \]
+
+    <p>Different equivalence relations give different quotient sets, and hence, partitions.</p>
+
+    \[
+    S / \sim_t \ne S / \sim_s \iff t \ne s
+    \]
+
+    <p>The cardinality of a modulo partition corresponds to its modulus.</p>
+
+    \[
+    |S / \sim_t| = m
+    \]
+
+    <p>For example, the hour hand of a clock is modulo 12, and the minute hand is modulo 60.</p>
+
+    <p>Hence, the cardinality of the hour hand is 12, and the minute hand is 60.</p>
+
+    <p>Correspondingly, the decrements and increments to the cardinality of a simulator and simulated respectively, are done on the moduli of their clocks.</p>
+  </main>
+</body>
+</html>
