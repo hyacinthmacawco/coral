@@ -152,4 +152,19 @@ img, video, iframe, table {
 
 body {
   overflow-wrap: anywhere;
+  overflow-x: hidden;
+}
+
+main, main * {
+  max-width: 100%;
+}
+
+pre, pre code, code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+img, video, iframe, svg, canvas {
+  max-width: 100%;
 }
