@@ -1,8 +1,8 @@
 // Shared MathJax setup for every Coral article.
 window.MathJax = {
   tex: {
-    inlineMath: [['\\\\(', '\\\\)'], ['$', '$']],
-    displayMath: [['\\\\[', '\\\\]'], ['$$', '$$']]
+    inlineMath: [['\(', '\)'], ['$','$']],
+    displayMath: [['\[', '\]'], ['$$', '$$']]
   }
 };
 
