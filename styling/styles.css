@@ -1,11 +1,11 @@
 @font-face {
   font-family: 'Libre Baskerville';
-  src: url('fonts/libre-baskerville-latin-wght-normal.woff2') format('woff2');
+  src: url('libre-baskerville-latin-wght-normal.woff2') format('woff2');
 }
 
 @font-face {
   font-family: 'Gloock';
-  src: url('fonts/gloock-latin-400-normal.woff2') format('woff2');
+  src: url('gloock-latin-400-normal.woff2') format('woff2');
 }
 
 body {
